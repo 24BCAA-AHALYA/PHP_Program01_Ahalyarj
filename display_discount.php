@@ -1,14 +1,15 @@
 <?php
- $prd_nm=$_post['prd_nm'];
- $prd_nm=$_post['price'];
- $dis_pri=$_post['dis_pri'];
- $dis_amt=($price*dis_pri)/100;
- $sub_tot=$price-$dis_amt;
- echo"The product Discount price ";
- echo" Product Discount :".$prd_nm;
- echo"Price:".$price;
- echo"Discount Amount:".$dis_amt;
- echo"final Price:".$Sub_total;
+    $product_description = $_POST['product_description'] ?? '';
+    $list_price = (float) ($_POST['list_price'] ?? 0);
+    $discount_percent = (float) ($_POST['discount_percent'] ?? 0);
+
+    $discount = $list_price * $discount_percent * 0.01;
+    $discount_price = $list_price - $discount;
+
+    $list_price_formatted = '$' . number_format($list_price, 2);
+    $discount_percent_formatted = $discount_percent . '%';
+    $discount_formatted = '$' . number_format($discount, 2);
+    $discount_price_formatted = '$' . number_format($discount_price, 2);
 ?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
