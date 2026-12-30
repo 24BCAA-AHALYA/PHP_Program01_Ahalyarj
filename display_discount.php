@@ -1,3 +1,15 @@
+<?php
+ $prd_nm=$_post['prd_nm'];
+ $prd_nm=$_post['price'];
+ $dis_pri=$_post['dis_pri'];
+ $dis_amt=($price*dis_pri)/100;
+ $sub_tot=$price-$dis_amt;
+ echo"The product Discount price ";
+ echo" Product Discount :".$prd_nm;
+ echo"Price:".$price;
+ echo"Discount Amount:".$dis_amt;
+ echo"final Price:".$Sub_total;
+?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
